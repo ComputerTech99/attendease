@@ -1,9 +1,23 @@
-# AttendEase – 75% Attendance Planner
+<div align="center">
 
-A small web app built for the **Computational Thinking as an Engineering Mindset** individual activity (IPS, Jain Deemed-to-be University).
+# AttendEase
 
-**Live site:** https://computertech99.github.io/attendease/
-**Demo video:** https://computertech99.github.io/attendease/assets/demo.mp4
+**Know exactly how many classes you can skip, and how many you can't.**
+
+A 75% attendance planner for college students. No sign-up, no install, works offline in the browser.
+
+[**Live site**](https://computertech99.github.io/attendease/) · [**Demo video**](https://computertech99.github.io/attendease/assets/demo.mp4)
+
+![HTML5](https://img.shields.io/badge/HTML5-single%20file-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-vanilla-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![No dependencies](https://img.shields.io/badge/dependencies-none-16A34A?style=flat-square)
+![GitHub Pages](https://img.shields.io/badge/hosted%20on-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
+
+Built for the **Computational Thinking as an Engineering Mindset** activity (IPS, Jain Deemed-to-be University).
+
+</div>
+
+---
 
 ## Problem
 
@@ -46,4 +60,22 @@ END IF
 
 ## Run locally
 
-Open `index.html` in any browser. No build step and no dependencies.
+```bash
+git clone https://github.com/ComputerTech99/attendease.git
+cd attendease
+open index.html        # or double-click it; any modern browser works
+```
+
+No build step, no dependencies and no server. Everything lives in a single `index.html`.
+
+## Tech
+
+| Concern | Choice |
+| :--- | :--- |
+| App | One `index.html` with inline HTML, CSS and vanilla JavaScript |
+| Storage | Browser `localStorage`; nothing is sent to a server |
+| Hosting | GitHub Pages |
+
+## Author
+
+Built by [Ojash Kumar Gupta](https://ojashkgupta.online).
